@@ -951,9 +951,9 @@
 
         scenes.forEach(function (sc, i) {
           const dist = Math.abs(activeFloat - i);
-          const vis = Math.max(0, 1 - dist * 1.18);
+          const vis = Math.max(0, 1 - dist * 2.35);
           const eased = vis * vis * (3 - 2 * vis);
-          const shiftY = (i - activeFloat) * 38;
+          const shiftY = (i - activeFloat) * 56;
           const scale = 0.96 + eased * 0.04;
           sc.style.opacity = eased.toFixed(3);
           sc.style.transform = "translate3d(0, " + shiftY.toFixed(1) + "px, 0) scale(" + scale.toFixed(3) + ")";
